@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores do Paraguai</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fuente de Google para mejor tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🇵🇾 Sabores do Paraguai</h1>
+            <p>As melhores receitas tradicionais para sua mesa</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Sección de Cultura -->
+        <section id="culture-section">
+            <h2>A Alma da Cozinha Paraguaia</h2>
+            <p>A gastronomia do Paraguai é um tesouro escondido da América do Sul. Nascida da fusão entre a cultura Guarani e a influência espanhola, ela se destaca pelo uso criativo da mandioca, do milho, de carnes frescas e queijos artesanais. Mais do que alimento, é uma expressão de hospitalidade e tradição.</p>
+        </section>
+
+        <!-- Sección de Recetas Existentes -->
+        <section id="recipes-section">
+            <h2>Receitas em Destaque</h2>
+            
+            <!-- Barra de Búsqueda -->
+            <input type="text" id="search-input" placeholder="Buscar receita por nome..." class="search-bar">
+
+            <div class="recipe-grid" id="recipe-grid">
+                
+                <!-- Tarjeta 1: Sopa Paraguaya -->
+                <article class="card">
+                    <img src="img/sopa.png" alt="Sopa Paraguaya">
+                    <div class="card-content">
+                        <h3>Sopa Paraguaya</h3>
+                        <p>O único "sopa" sólida do mundo. Um bolo salgado de milho, queijo e cebola delicioso.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 2: Chipa -->
+                <article class="card">
+                    <img src="img/chipa.png" alt="Chipa">
+                    <div class="card-content">
+                        <h3>Chipa Tradicional</h3>
+                        <p>Pão de queijo com amido de mandioca e anis. Crocante por fora, macio por dentro.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 3: Mbeju -->
+                <article class="card">
+                    <img src="img/mbeju.png" alt="Mbeju">
+                    <div class="card-content">
+                        <h3>Mbeju</h3>
+                        <p>Uma panqueca de amido de mandioca e muito queijo. Perfeito para o café da tarde.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 4: Vori Vori -->
+                <article class="card">
+                    <img src="img/vori.png" alt="Vori Vori">
+                    <div class="card-content">
+                        <h3>Vori Vori</h3>
+                        <p>Um caldo rico de frango com bolinhas macias feitas de farinha de milho e queijo.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 5: Chipa Guasu -->
+                <article class="card">
+                    <img src="img/guasu.png" alt="Chipa Guasu">
+                    <div class="card-content">
+                        <h3>Chipa Guasu</h3>
+                        <p>Torta de milho verde fresco (choclo), cebola e queijo. Úmida e saborosa.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 6: Pastel Mandi'o -->
+                <article class="card">
+                    <img src="img/pastel.png" alt="Pastel Mandi'o">
+                    <div class="card-content">
+                        <h3>Pastel Mandi'o</h3>
+                        <p>Empanada frita com massa feita de purê de mandioca e recheio de carne.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 7: Payagua Mascada -->
+                <article class="card">
+                    <img src="img/payagua.png" alt="Payagua Mascada">
+                    <div class="card-content">
+                        <h3>Payagua Mascada</h3>
+                        <p>Um hambúrguer nutritivo de mandioca e carne, típico das festas de São João.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 8: Bife Koygua -->
+                <article class="card">
+                    <img src="img/bife.png" alt="Bife Koygua">
+                    <div class="card-content">
+                        <h3>Bife Koygua</h3>
+                        <p>Bife suculento coberto com cebolas caramelizadas e ovos fritos.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 9: Kiveve -->
+                <article class="card">
+                    <img src="img/kiveve.png" alt="Kiveve">
+                    <div class="card-content">
+                        <h3>Kiveve</h3>
+                        <p>Creme doce e energético feito de abóbora (andai) e farinha de milho.</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+                <!-- Tarjeta 10: Tereré -->
+                <article class="card">
+                    <img src="img/terere.png" alt="Tereré">
+                    <div class="card-content">
+                        <h3>Tereré</h3>
+                        <p>A bebida nacional. Infusão gelada de erva-mate e ervas medicinais (yuyos).</p>
+                        <button class="btn-recipe">Ver Receita</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección del Formulario -->
+        <section id="upload-section">
+            <h2>Envie sua Receita</h2>
+            <p>Você tem uma versão especial de um prato paraguaio? Compartilhe conosco!</p>
+            
+            <form id="recipe-form">
+                <div class="form-group">
+                    <label for="title">Nome do Prato</label>
+                    <input type="text" id="title" placeholder="Ex: Chipa Guasu" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ingredients">Ingredientes (separados por vírgula)</label>
+                    <textarea id="ingredients" rows="3" placeholder="Ex: Milho, ovos, queijo, leite..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="preparation">Modo de Preparo</label>
+                    <textarea id="preparation" rows="4" placeholder="Ex: Misture tudo e asse por 40 min..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="image">Foto do Prato</label>
+                    <input type="file" id="image" accept="image/*" required>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Receita</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Modal de Detalhes da Receita -->
+    <div id="recipe-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Titulo da Receita</h2>
+            <img id="modal-image" src="" alt="Imagem da receita">
+            <div class="modal-body">
+                <h3>Ingredientes:</h3>
+                <p id="modal-ingredients"></p>
+                <h3>Modo de Preparo:</h3>
+                <p id="modal-preparation"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Sabores do Paraguai - Conectando culturas.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
